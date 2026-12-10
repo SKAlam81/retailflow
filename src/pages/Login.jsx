@@ -136,19 +136,6 @@ export default function Login({ language }) {
             </div>
           )}
 
-          {/* Forgot Password Link (only on login mode) */}
-          {!isSignUp && !isForgotPassword && (
-            <div className="flex justify-end">
-              <button 
-                type="button"
-                onClick={() => { setIsForgotPassword(true); setError(''); }}
-                className="text-sm text-indigo-600 hover:underline"
-              >
-                {t.forgotPassword}
-              </button>
-            </div>
-          )}
-
           {/* Submit Button */}
           <button
             type="submit"
@@ -165,6 +152,19 @@ export default function Login({ language }) {
             }
           </button>
         </form>
+
+        {/* Forgot Password Link - ALWAYS VISIBLE (below submit button) */}
+        {!isForgotPassword && (
+          <div className="text-center mt-3">
+            <button 
+              type="button"
+              onClick={() => { setIsForgotPassword(true); setError(''); }}
+              className="text-sm text-indigo-600 hover:underline"
+            >
+              {t.forgotPassword}
+            </button>
+          </div>
+        )}
 
         {/* Footer links */}
         <div className="mt-4 text-center space-y-2">
