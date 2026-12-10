@@ -22,6 +22,7 @@ import SuperAdmin from './pages/SuperAdmin';
 import Payment from './pages/Payment';
 import Expired from './pages/Expired';
 import { supabase } from './supabase';
+import ResetPassword from './pages/ResetPassword'; 
 
 export default function App() {
   const [currency, setCurrency] = useState({ symbol: '৳', code: 'BDT' });
@@ -258,6 +259,7 @@ if (!isSubscriptionValid() && !['/subscription', '/payment', '/super-admin'].inc
             <Route path="/subscription" element={<Subscription language={language} companyId={companyId} />} />
             <Route path="/super-admin" element={<SuperAdmin currency={currency} language={language} />} />
             <Route path="/payment" element={<Payment language={language} companyId={companyId} />} />
+            <Route path="/reset-password" element={<ResetPassword language={language} />} />
           </Routes>
         </div>
       </main>
