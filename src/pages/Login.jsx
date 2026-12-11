@@ -152,7 +152,6 @@ export default function Login({ language }) {
             }
           </button>
         </form>
-
 <div className="text-center mt-3">
   <button 
     type="button"
@@ -162,7 +161,6 @@ export default function Login({ language }) {
     পাসওয়ার্ড ভুলে গেছেন?
   </button>
 </div>
-
         {/* Footer links */}
         <div className="mt-4 text-center space-y-2">
           {isForgotPassword ? (
