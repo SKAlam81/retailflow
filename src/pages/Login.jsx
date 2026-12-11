@@ -154,15 +154,15 @@ export default function Login({ language }) {
         </form>
 
         {/* Forgot Password Link - ALWAYS VISIBLE */}
-        <div className="text-center mt-3">
-          <button 
-            type="button"
-            onClick={() => { setIsForgotPassword(true); setError(''); }}
-            className="text-sm text-indigo-600 hover:underline"
-          >
-            {t.forgotPassword}
-          </button>
-        </div>
+<div className="text-center mt-3">
+  <button 
+    type="button"
+    onClick={() => { setIsForgotPassword(true); setError(''); }}
+    className="text-sm text-indigo-600 hover:underline"
+  >
+    পাসওয়ার্ড ভুলে গেছেন?
+  </button>
+</div>
 
         {/* Footer links */}
         <div className="mt-4 text-center space-y-2">
