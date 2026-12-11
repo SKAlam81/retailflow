@@ -153,7 +153,6 @@ export default function Login({ language }) {
           </button>
         </form>
 
-        {/* Forgot Password Link - UPDATED */}
 <div className="text-center mt-3">
   <button 
     type="button"
